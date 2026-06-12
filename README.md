@@ -9,13 +9,11 @@ Keep these files inside the repo:
 ```txt
 repo/
   .vscode/
-    settings.json
     tasks.json
     launch.json
   README.md
 ```
 
-`.vscode/settings.json` controls editor behavior.
 `.vscode/tasks.json` builds the current C++ file.
 `.vscode/launch.json` runs/debugs the compiled `.exe`.
 
