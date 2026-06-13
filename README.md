@@ -124,6 +124,7 @@ using namespace std;
 #define ll long long
 #define all(v) (v).begin(), (v).end()
 #define sz(v) ((int)(v).size())
+typedef vector<int> vi;
 
 void solve() {
     // code here

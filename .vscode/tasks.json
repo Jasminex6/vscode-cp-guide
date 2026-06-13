@@ -32,7 +32,8 @@
                 "reveal": "always",
                 "focus": true,
                 "panel": "shared",
-                "clear": true
+                "clear": true,
+                "showReuseMessage": false
             }
         }
     ]
